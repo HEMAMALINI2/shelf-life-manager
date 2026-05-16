@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Package manager lockfiles
+package-lock.json
+npm-shrinkwrap.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+
+# Environment and secrets
+.env
+.env.*
+*.env
+*.local
+application-*.properties
+application-*.yml
+application-*.yaml
+application.properties
+
+# Build outputs
+dist/
+build/
+target/
+out/
+coverage/
+.vite/
+.vite-temp/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Java/Spring tooling
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+# Maven wrapper jar
+.mvn/wrapper/maven-wrapper.jar
